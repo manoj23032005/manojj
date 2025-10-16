@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cart - ReFurnish</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="/index.html">ReFurnish</a>
+      <nav class="nav">
+        <a href="/index.html">Home</a>
+        <a href="/products.html">Shop</a>
+        <a href="/sell.html">Sell</a>
+        <a class="active" href="/cart.html" id="cart-link">Cart <span class="badge" id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1>Your cart</h1>
+    <section id="cart-items" class="stack"></section>
+    <div class="card total">
+      <div>Subtotal</div>
+      <div id="subtotal"></div>
+      <button id="checkout" class="btn primary">Checkout</button>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> ReFurnish</p>
+    </div>
+  </footer>
+  <script src="/utils.js"></script>
+  <script src="/cart.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
