@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sell - ReFurnish</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="/index.html">ReFurnish</a>
+      <nav class="nav">
+        <a href="/index.html">Home</a>
+        <a href="/products.html">Shop</a>
+        <a class="active" href="/sell.html">Sell</a>
+        <a href="/cart.html" id="cart-link">Cart <span class="badge" id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <h1>Sell your furniture</h1>
+    <p>We offer fair prices for quality used furniture. Submit details below and we’ll get back with a quote.</p>
+    <form id="sell-form" class="card form">
+      <label>Title<input name="title" required placeholder="e.g. Walnut coffee table"/></label>
+      <label>Category
+        <select name="category" required>
+          <option>Sofa</option><option>Chair</option><option>Table</option><option>Storage</option><option>Bed</option>
+        </select>
+      </label>
+      <label>Condition
+        <select name="condition" required>
+          <option>Like New</option><option>Refurbished</option><option>Good</option>
+        </select>
+      </label>
+      <label>Estimated age (years)<input name="age" type="number" min="0" max="50" required/></label>
+      <label>Material<input name="material" placeholder="e.g. Oak, Leather"/></label>
+      <label>Photos (URLs, comma-separated)<input name="images" placeholder="https://..."/></label>
+      <label>Description<textarea name="description" rows="4" placeholder="Tell us about the item"></textarea></label>
+      <button class="btn primary" type="submit">Submit for quote</button>
+      <p id="sell-confirm" class="muted" hidden>Thanks! We'll email a quote shortly.</p>
+    </form>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> ReFurnish</p>
+    </div>
+  </footer>
+  <script src="/utils.js"></script>
+  <script src="/sell.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

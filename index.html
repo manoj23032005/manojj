@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ReFurnish - Preloved Furniture Marketplace</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="/index.html">ReFurnish</a>
+      <nav class="nav">
+        <a href="/index.html">Home</a>
+        <a href="/products.html">Shop</a>
+        <a href="/sell.html">Sell</a>
+        <a href="/cart.html" id="cart-link">Cart <span class="badge" id="cart-count">0</span></a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Quality used furniture, refurbished with care</h1>
+        <p>Buy beautifully restored pieces or sell yours for a fair price.</p>
+        <div class="actions">
+          <a class="btn primary" href="/products.html">Shop now</a>
+          <a class="btn" href="/sell.html">Sell your furniture</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true"></div>
+    </section>
+    <section>
+      <h2>Featured categories</h2>
+      <div class="grid categories">
+        <a class="card" href="/products.html?category=Sofa">
+          <img src="/assets/sofa.svg" alt="Sofas"/>
+          <div class="card-body">Sofas</div>
+        </a>
+        <a class="card" href="/products.html?category=Chair">
+          <img src="/assets/chair.svg" alt="Chairs"/>
+          <div class="card-body">Chairs</div>
+        </a>
+        <a class="card" href="/products.html?category=Table">
+          <img src="/assets/table.svg" alt="Tables"/>
+          <div class="card-body">Tables</div>
+        </a>
+        <a class="card" href="/products.html?category=Storage">
+          <img src="/assets/storage.svg" alt="Storage"/>
+          <div class="card-body">Storage</div>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> ReFurnish</p>
+    </div>
+  </footer>
+  <script src="/utils.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
